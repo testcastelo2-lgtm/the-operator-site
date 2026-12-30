@@ -23,3 +23,7 @@ Puis ouvrir http://localhost:8000.
 - style.css contient les couleurs et la mise en page responsive.
 - app.js contient les interactions et les données des marqueurs.
 - map.svg et icon.svg contiennent la carte et le logo.
+
+## Site en ligne
+
+https://testcastelo2-lgtm.github.io/the-operator-site/
