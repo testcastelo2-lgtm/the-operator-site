@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#161815">
+<meta name="description" content="Découvrez The Operator, une vitrine de jeu d’investigation et de renseignement.">
+<title>The Operator — Centre de commandement</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#accueil" aria-label="The Operator, accueil"><span class="brand-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 35 11v18l-15 8-15-8V11z M20 9l10 5v12l-10 5-10-5V14z M20 13v14 M13 20h14"/></svg></span><span>THE OPERATOR<small>COMMAND NETWORK</small></span></a>
+  <nav aria-label="Navigation principale"><a href="#accueil" class="active">Accueil</a><a href="#univers">Univers</a><a href="#dossier">Dossier</a></nav>
+  <span class="online"><i></i> SYSTÈME EN LIGNE</span>
+</header>
+<main>
+<section id="accueil" class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="dash"></span> CENTRE DE COMMANDEMENT</div>
+    <h1>THE<br>OPERATOR<span class="period">.</span></h1>
+    <p class="intro">L’information est votre seule arme.</p>
+    <p class="description">Analysez les dossiers, suivez les signaux et déchiffrez les indices. Entrez dans l’univers de The Operator.</p>
+    <div class="actions"><button class="primary" id="open-file">Consulter le dossier <span>↗</span></button><a class="secondary" href="#univers">Explorer l’univers <span>↓</span></a></div>
+  </div>
+  <div class="map-frame" aria-label="Carte interactive du secteur">
+    <div class="map-head"><span><b class="square"></b> CARTE TACTIQUE</span><span>LIVE / 04</span></div>
+    <div class="map-view">
+      <div class="map-image"></div><div class="scan"></div>
+      <div class="map-cross top-left"></div><div class="map-cross bottom-right"></div>
+      <button class="pin pin-one selected" data-point="0" aria-label="Point 01, centre de transit"><span></span></button>
+      <button class="pin pin-two" data-point="1" aria-label="Point 02, relais nord"><span></span></button>
+      <button class="pin pin-three" data-point="2" aria-label="Point 03, zone ouest"><span></span></button>
+      <div class="target-label" id="target-label">P01 / TRANSIT</div>
+      <span class="compass">N<br>▲</span>
+    </div>
+    <div class="map-foot"><span id="coordinates">48° 51′ 24″ N &nbsp; 2° 21′ 08″ E</span><span class="scale">▏━━▏ 500 M</span></div>
+  </div>
+</section>
+<div class="telemetry"><span><b>01</b> / RENSEIGNEMENT</span><span><b>02</b> / ANALYSE</span><span><b>03</b> / INVESTIGATION</span><span class="telemetry-end">● &nbsp; CANAL SÉCURISÉ</span></div>
+<section id="univers" class="universe">
+  <div class="section-heading"><div><div class="eyebrow"><span class="dash"></span> UNIVERS DU JEU</div><h2>Le bureau de l’opérateur</h2></div><span class="section-index">[ 01 — 03 ]</span></div>
+  <div class="cards">
+    <article><div class="card-icon"><svg viewBox="0 0 40 40"><path d="M7 11h11l4 4h11v17H7z M7 11V7h12l4 4h10v4"/></svg></div><span class="number">01 / DOSSIERS</span><h3>Consulter</h3><p>Parcourez les informations disponibles et repérez les éléments importants.</p></article>
+    <article><div class="card-icon"><svg viewBox="0 0 40 40"><circle cx="17" cy="17" r="10"/><path d="m24 24 9 9 M12 17h10 M17 12v10"/></svg></div><span class="number">02 / INDICES</span><h3>Analyser</h3><p>Comparez les données et établissez des liens entre les indices.</p></article>
+    <article><div class="card-icon"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="12"/><circle cx="20" cy="20" r="5"/><path d="M20 3v9 M20 28v9 M3 20h9 M28 20h9"/></svg></div><span class="number">03 / SIGNALS</span><h3>Localiser</h3><p>Explorez la carte et examinez les points d’intérêt du secteur.</p></article>
+  </div>
+</section>
+<section id="dossier" class="dossier-strip"><div><div class="eyebrow"><span class="dash"></span> ARCHIVES</div><h2>Dossier opérationnel</h2><p>Accédez au briefing de démonstration.</p></div><button class="primary" id="open-file-bottom">Ouvrir le dossier <span>↗</span></button></section>
+</main>
+<footer><span>THE OPERATOR / COMMAND NETWORK</span><a href="#accueil">Retour en haut ↑</a></footer>
+<dialog id="file-dialog">
+  <div class="dialog-head"><span class="eyebrow"><span class="dash"></span> ARCHIVES / 001</span><button id="close-file" aria-label="Fermer">×</button></div>
+  <h2>Briefing opérateur</h2><div class="file-tag">DOSSIER DE DÉMONSTRATION</div>
+  <p>Votre mission consiste à examiner les points signalés sur la carte tactique. Sélectionnez chaque marqueur pour consulter sa fiche.</p>
+  <div class="file-list"><div><b>P01</b> Centre de transit <span>À examiner</span></div><div><b>P02</b> Relais nord <span>À examiner</span></div><div><b>P03</b> Zone ouest <span>À examiner</span></div></div>
+  <button class="primary" id="return-map">Examiner la carte <span>↗</span></button>
+</dialog>
+</body>
+</html>
